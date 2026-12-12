@@ -3,7 +3,7 @@
 
 package:
   name: r-numbers
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 01e3150612a16eae2747f141f31f9edcae9f9f5df0136a209bf0cd866f5affcd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
